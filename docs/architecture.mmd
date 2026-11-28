@@ -1,0 +1,15 @@
+flowchart TD
+ A[Raw IMDb Reviews / User CSV / Single Review] --> B[Data Validation and Cleaning]
+ B --> C[Preprocessing: HTML, URLs, Normalization, Tokenization, Stop Words, Lemmatization]
+ C --> D1[Bag of Words]
+ C --> D2[TF-IDF]
+ C --> D3[Pretrained DistilBERT Tokenizer and Embeddings]
+ D1 --> E1[Multinomial Naive Bayes]
+ D2 --> E2[Logistic Regression]
+ D3 --> E3[DistilBERT SST-2]
+ E1 --> F[Evaluation: Accuracy, Precision, Recall, F1]
+ E2 --> F
+ E3 --> F
+ F --> G[Confusion Matrix and Error Analysis]
+ G --> H[Streamlit Dashboard]
+ H --> I[Prediction, Confidence, Score Distribution, CSV Export]
